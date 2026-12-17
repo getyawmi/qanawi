@@ -223,7 +223,7 @@ h1 {
 .sw5 { height: 66%; background: #d9c9ad; }
 
 /* ===== sections ===== */
-.sec { padding: 60px 0; }
+.sec { padding: 60px 0; scroll-margin-top: 74px; }
 
 .sec-alt { background: var(--cream); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 
