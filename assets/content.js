@@ -26,13 +26,13 @@ window.SITE = {
 
   /* صور الأعمال: غيّر اسم الملف في img لأي صورة تحطها في assets/works/ بنفس المقاس */
   works: [
-    { img: 'assets/works/w1.jpg', t: 'دهان حوائط' },
-    { img: 'assets/works/w2.jpg', t: 'ديكور حائط' },
-    { img: 'assets/works/w3.jpg', t: 'دهان أبواب وخشب' },
-    { img: 'assets/works/w4.jpg', t: 'ورق حائط' },
-    { img: 'assets/works/w5.jpg', t: 'واجهة خارجية' },
-    { img: 'assets/works/w6.jpg', t: 'سقف ودهان لامع' },
-    { img: 'assets/works/w7.jpg', t: 'رسم على الحائط' },
-    { img: 'assets/works/w8.jpg', t: 'تأسيس وتجهيز' }
+    { img: 'assets/works/w1.jpg', t: 'سقف جبس بإضاءة مخفية' },
+    { img: 'assets/works/w2.jpg', t: 'دهانات حوائط وبراويز' },
+    { img: 'assets/works/w3.jpg', t: 'دهان رخامي ووحدة تلفزيون' },
+    { img: 'assets/works/w4.jpg', t: 'ديكور سقف وبلاكور' },
+    { img: 'assets/works/w5.jpg', t: 'دهانات وألوان غرفة أطفال' },
+    { img: 'assets/works/w6.jpg', t: 'دهانات حوائط وبراويز — سفرة' },
+    { img: 'assets/works/w7.jpg', t: 'سقف وبراويز حوائط' },
+    { img: 'assets/works/w8.jpg', t: 'أعمدة بدهان ديكوري' }
   ]
 };

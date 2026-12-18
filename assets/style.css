@@ -122,11 +122,27 @@ a { color: inherit; }
 
 /* ===== hero ===== */
 .hero {
-  background:
-    radial-gradient(120% 80% at 90% 0%, #fbf5ea 0%, rgba(251, 245, 234, 0) 60%),
-    var(--cream);
+  position: relative;
+  background: var(--cream) url('works/w1.jpg') center/cover no-repeat;
   border-bottom: 1px solid var(--line);
+  overflow: hidden;
 }
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to left,
+      rgba(246, 239, 228, .97) 0%,
+      rgba(246, 239, 228, .94) 38%,
+      rgba(246, 239, 228, .72) 62%,
+      rgba(246, 239, 228, .38) 82%,
+      rgba(246, 239, 228, .22) 100%);
+  pointer-events: none;
+}
+
+.hero-in { position: relative; z-index: 1; }
 
 .hero-in {
   display: grid;
@@ -534,5 +550,19 @@ body {
   .step p {
     font-size: 16px;
     line-height: 1.8;
+  }
+}
+
+
+/* الهيرو على الموبايل: صورة أخف وتعتيم أقوى عشان النص */
+@media (max-width: 760px) {
+  .hero {
+    background-position: center 30%;
+  }
+  .hero::before {
+    background: linear-gradient(to bottom,
+      rgba(246, 239, 228, .97) 0%,
+      rgba(246, 239, 228, .95) 55%,
+      rgba(246, 239, 228, .80) 100%);
   }
 }
