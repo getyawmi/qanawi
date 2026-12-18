@@ -90,7 +90,12 @@ a { color: inherit; }
   width: 26px;
   height: 26px;
   border-radius: 7px 7px 2px 2px;
-  background: linear-gradient(160deg, var(--clay) 0 55%, var(--gold) 55% 100%);
+  /* مكان اللوجو: أول ما يوصل ملف assets/logo.png يظهر لوحده فوق اللون،
+     ولو الملف مش موجود بيفضل المربع الملوّن زي ما هو */
+  background-image: url('logo.png'), linear-gradient(160deg, var(--clay) 0 55%, var(--gold) 55% 100%);
+  background-size: contain, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
   box-shadow: inset 0 0 0 1px rgba(34, 30, 26, .12);
 }
 
