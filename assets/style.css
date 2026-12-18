@@ -1,4 +1,11 @@
 @font-face {
+  font-family: 'Amiri';
+  src: url('fonts/amiri-ar.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
   font-family: 'Naskh';
   src: url('fonts/naskh-ar.woff2') format('woff2');
   font-weight: 400 700;
@@ -6,16 +13,20 @@
 }
 
 :root {
-  --cream: #f6efe4;
-  --paper: #fffdf9;
-  --ink: #221e1a;
-  --ink-soft: #3a332c;
-  --muted: #6f655a;
-  --clay: #b0522c;
-  --clay-d: #8f3f20;
-  --gold: #c99a4e;
-  --sand: #e8d9bf;
-  --line: #e3d6c3;
+  --cream: #f8f0e4;
+  --paper: #fffdf8;
+  --ink: #261d17;
+  --ink-soft: #3b3129;
+  --muted: #75675b;
+  --clay: #b4572f;
+  --clay-d: #8c3f1f;
+  --gold: #c08f45;
+  --sand: #eddfc9;
+  --line: #e6d7c2;
+  --wa: #25d366;
+  --wa-d: #1eb257;
+  --fb: #1877f2;
+  --fb-d: #0f63d6;
   --wrap: 1080px;
 }
 
@@ -393,4 +404,135 @@ h1 {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .btn { transition: none; }
+}
+
+
+/* ===== تحديث الهوية: خط العناوين + ألوان الأزرار + مراحل التأسيس ===== */
+h1,
+.h2,
+.brand-txt,
+.step .n {
+  font-family: 'Amiri', 'Naskh', serif;
+}
+
+h1 {
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+
+.h2 {
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+body {
+  background: var(--paper);
+}
+
+.sec-alt {
+  background: var(--cream);
+}
+
+.btn-wa {
+  background: var(--wa);
+  color: #06331a;
+  box-shadow: 0 10px 22px -12px rgba(37, 211, 102, .95);
+}
+
+.btn-wa:hover {
+  background: var(--wa-d);
+  color: #fff;
+}
+
+.btn-fb {
+  background: var(--fb);
+  color: #fff;
+  border-color: var(--fb);
+  box-shadow: 0 10px 22px -12px rgba(24, 119, 242, .95);
+}
+
+.btn-fb:hover {
+  background: var(--fb-d);
+  border-color: var(--fb-d);
+  color: #fff;
+}
+
+.btn-fb .ico,
+.btn-wa .ico {
+  flex: none;
+}
+
+/* مراحل التأسيس */
+.sec-stages {
+  background: var(--cream);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.stages-lead {
+  margin: -12px 0 26px;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+  counter-reset: none;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 14px;
+  align-items: start;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 15px 17px;
+  box-shadow: 0 2px 0 rgba(38, 29, 23, .02);
+}
+
+.step .n {
+  width: 40px;
+  height: 40px;
+  border-radius: 13px;
+  background: var(--clay);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.step p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 560px) {
+  .step {
+    grid-template-columns: 34px 1fr;
+    gap: 11px;
+    padding: 13px 14px;
+  }
+
+  .step .n {
+    width: 34px;
+    height: 34px;
+    border-radius: 11px;
+    font-size: 17px;
+  }
+
+  .step p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
 }
