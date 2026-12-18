@@ -123,7 +123,7 @@ a { color: inherit; }
 /* ===== hero ===== */
 .hero {
   position: relative;
-  background: var(--cream) url('works/w1.jpg') center/cover no-repeat;
+  background: var(--cream) url('hero.jpg') center top/cover no-repeat;
   border-bottom: 1px solid var(--line);
   overflow: hidden;
 }
@@ -557,7 +557,7 @@ body {
 /* الهيرو على الموبايل: صورة أخف وتعتيم أقوى عشان النص */
 @media (max-width: 760px) {
   .hero {
-    background-position: center 30%;
+    background-position: center top;
   }
   .hero::before {
     background: linear-gradient(to bottom,
